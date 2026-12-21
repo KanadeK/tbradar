@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/KanadeK/tbradar/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/tbradar/actions/workflows/ci.yml)
 [![Pages](https://github.com/KanadeK/tbradar/actions/workflows/pages.yml/badge.svg)](https://github.com/KanadeK/tbradar/actions/workflows/pages.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2457d6.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **把自己的待读清单对准书架，找出眼前那些早就想读的书。照片始终留在浏览器里。**
 
@@ -96,4 +96,4 @@ npm run release:check
 
 ## 许可
 
-[MIT](LICENSE) © 2026 KanadeK。生成式首图的来源说明见 [docs/asset-provenance.md](docs/asset-provenance.md)。
+[MITNC-1.0](LICENSE) © 2026 KanadeK。生成式首图的来源说明见 [docs/asset-provenance.md](docs/asset-provenance.md)。

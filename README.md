@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/KanadeK/tbradar/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/tbradar/actions/workflows/ci.yml)
 [![Pages](https://github.com/KanadeK/tbradar/actions/workflows/pages.yml/badge.svg)](https://github.com/KanadeK/tbradar/actions/workflows/pages.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2457d6.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **Find the books you already want inside a crowded shelf photo. The photo never leaves your browser.**
 
@@ -123,4 +123,4 @@ Small adapters, synthetic regression shelves, accessibility fixes, and documente
 
 ## License
 
-[MIT](LICENSE) © 2026 KanadeK. The generated hero asset has separate provenance notes in [docs/asset-provenance.md](docs/asset-provenance.md).
+[MITNC-1.0](LICENSE) © 2026 KanadeK. The generated hero asset has separate provenance notes in [docs/asset-provenance.md](docs/asset-provenance.md).
